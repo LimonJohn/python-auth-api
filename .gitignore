@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Local notes
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
